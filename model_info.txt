@@ -1,0 +1,11 @@
+Food Freshness Detection Model
+==================================================
+
+Model saved as: food_freshness_model.h5
+Image size: 128x128
+Classes: ['Fresh', 'Rotten']
+
+Test Accuracy: 0.8438
+Test Loss: 0.4492
+
+Training completed successfully!
